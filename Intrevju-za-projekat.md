@@ -15,4 +15,5 @@
 # Korisnici
 1. Da li korisnici trebaju da se registruju, ukoliko da, na koji način
 2. Da li korisnici kuhara mogu da ocjenjuju recepte koristeći zvjezdice?
+3. Koje vrste pomoci aplikacija treba da ponudi korisniku?
 3. Da li korisnici mogu da komentarišu recepte?
